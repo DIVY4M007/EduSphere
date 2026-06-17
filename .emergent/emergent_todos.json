@@ -20,32 +20,32 @@
     "status": "completed"
   },
   {
-    "content": "Phase 1: Run test_core.py — must pass multi-tenant isolation + RBAC + JWT refresh + Stripe smoke + LLM smoke",
+    "content": "Phase 1: Run test_core.py — 21/21 PASSED",
     "status": "completed"
   },
   {
     "content": "Phase 2: Get design guidelines from design_agent",
-    "status": "in_progress"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Install backend + frontend dependencies",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build full backend (Core 8 modules) — routers/services/models",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build full frontend (Core 8 modules) — layout/pages/components",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Verify all Phase 2 user stories implemented",
-    "status": "pending"
+    "status": "completed"
   },
   {
-    "content": "Phase 2: End-to-End testing via testing_agent_v3",
-    "status": "pending"
+    "content": "Phase 2: End-to-End testing via testing_agent_v3 (backend + frontend)",
+    "status": "in_progress"
   },
   {
     "content": "Phase 2: Fix all bugs reported by testing agent",

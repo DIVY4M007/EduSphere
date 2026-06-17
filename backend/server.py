@@ -16,6 +16,16 @@ from app.routers import students as students_router
 from app.routers import payments as payments_router
 from app.routers import webhooks as webhooks_router
 from app.routers import ai as ai_router
+from app.routers import academics as academics_router
+from app.routers import staff as staff_router
+from app.routers import attendance as attendance_router
+from app.routers import exams as exams_router
+from app.routers import fees as fees_router
+from app.routers import announcements as announcements_router
+from app.routers import dashboard as dashboard_router
+from app.routers import imports as imports_router
+from app.routers import settings as settings_router
+from app.routers import users as users_router
 from app.seed import run_seed
 
 app = FastAPI(title=settings.APP_NAME, version='1.0.0')
@@ -27,7 +37,17 @@ api_v1 = APIRouter(prefix='/v1')
 api_v1.include_router(auth_router.router)
 api_v1.include_router(tenants_router.router)
 api_v1.include_router(students_router.router)
+api_v1.include_router(staff_router.router)
+api_v1.include_router(academics_router.router)
+api_v1.include_router(attendance_router.router)
+api_v1.include_router(exams_router.router)
+api_v1.include_router(fees_router.router)
 api_v1.include_router(payments_router.router)
+api_v1.include_router(announcements_router.router)
+api_v1.include_router(dashboard_router.router)
+api_v1.include_router(imports_router.router)
+api_v1.include_router(settings_router.router)
+api_v1.include_router(users_router.router)
 api_v1.include_router(ai_router.router)
 
 api_router.include_router(api_v1)
