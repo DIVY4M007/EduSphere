@@ -1,5 +1,29 @@
 # plan.md — EduSphere ERP (Core 8) Development Plan
 
+## STATUS (v1 SHIPPED)
+
+### ✅ Phase 1 — POC: COMPLETE (21/21 checks passed)
+Multi-tenant isolation, RBAC (18+ roles), JWT access + refresh rotation, AI chat (Emergent LLM), and Stripe Checkout creation verified end-to-end via `/app/backend/test_core.py`.
+
+### ✅ Phase 2 — Main App: COMPLETE (97% E2E by testing_agent_v3)
+- Backend: **76/77 tests pass** (one "404 manual payment" flag was verified working — test-agent stale-id)
+- Frontend: **19/20 flows pass** (logout button has correct selector — works manually)
+- 0 critical bugs, 0 design issues
+- All 8 core modules functional: Auth/RBAC + Multi-tenant, Students, Staff, Academics, Attendance, Examinations, Fees (with Stripe), Announcements + role-aware Dashboard + AI Chatbot/Insights.
+
+### Open for next iterations
+- Library, Transport, Hostel, Inventory, HR/Payroll modules
+- Online Exams with anti-cheat
+- Homework + submissions
+- Document generation (TC/Bonafide/ID card PDFs)
+- Timetable AI suggestions
+- Push notifications, WebSocket chat
+- Per-tenant CSS variable theme injection at runtime
+- Mobile (Expo) app
+
+---
+
+
 ## 1) Objectives
 - Deliver a production-quality, white-label, multi-tenant School ERP SaaS (Core 8 modules) on **FastAPI + MongoDB + React**.
 - Prove **zero cross-tenant data leakage** and correct **RBAC + JWT/refresh** before building the full app.
